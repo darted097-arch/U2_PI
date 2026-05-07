@@ -1,0 +1,83 @@
+[08/21 17:40:34.836] ([0]) [CSHM::Open] GetSecurityDescriptor(,,) start
+[08/21 17:40:34.836] ([0]) [CSHM::Open] OpenFileMapping(,,) start
+[08/21 17:40:34.836] ([0]) [CSHM::Open] OpenFileMapping(,,) error (2)
+[08/21 17:40:34.836] ([0]) [CSHM::Open] CreateFileMapping(,,) start
+[08/21 17:40:34.836] ([0]) [CSHM::Open] MapViewOfFile(,,) start
+[08/21 17:40:34.836] ([0]) [CSHM::Open] OK !
+[08/21 17:40:34.836] ([0]) PMSSERVER1 [CPU_01][192.168.0.2][6666]
+[08/21 17:40:34.836] ([0]) PMSSERVER2 [CPU_02][192.168.0.1][6666]
+[08/21 17:40:34.836] ([0]) SELECT_TIMEOUT = [2]
+[08/21 17:40:34.836] ([0]) PI_FILEPATH = [C:\\PMS_INTERFACE\\PIDATA\\]
+[08/21 17:40:34.836] ([0]) DEBUG_LOGGING_SKIP = [0]
+[08/21 17:40:34.836] ([0]) PiDataRcv_Thread START !!!!!!!
+[08/21 17:40:34.836] ([3]) StatusCheck_Thread START !!!!!!!
+[08/21 17:40:34.836] ([3]) FileSave_Thread START !!!!!!!
+[08/21 17:40:34.836] ([0]) getsockopt() SO_SNDBUF =(65535000)
+[08/21 17:40:34.836] ([0]) getsockopt() SO_RCVBUF =(65535000)
+[08/21 17:40:34.836] ([0]) CommFunc() --> recvData() WSAEINTR
+[08/21 17:40:36.849] ([0]) recvData() k = [0]
+[08/21 17:40:36.849] ([0]) CommFunc() <-- recvData() WSAEINTR
+[08/21 17:40:36.849] ([0]) recvData() timeout error [0]
+[08/21 17:40:36.849] ([0]) CommFunc() --> recvData() WSAEINTR
+[08/21 17:40:38.861] ([0]) recvData() k = [0]
+[08/21 17:40:38.861] ([0]) CommFunc() <-- recvData() WSAEINTR
+[08/21 17:40:38.861] ([0]) recvData() timeout error [0]
+[08/21 17:40:38.861] ([0]) CommFunc() --> recvData() WSAEINTR
+[08/21 17:40:38.892] ([3]) PI Rcv Data error !!!
+[08/21 17:40:39.906] ([3]) PI Rcv Data error !!!
+[08/21 17:40:40.874] ([0]) recvData() k = [0]
+[08/21 17:40:40.874] ([0]) CommFunc() <-- recvData() WSAEINTR
+[08/21 17:40:40.874] ([0]) recvData() timeout error [0]
+[08/21 17:40:40.874] ([0]) CommFunc() --> recvData() WSAEINTR
+[08/21 17:40:40.920] ([3]) PI Rcv Data error !!!
+[08/21 17:40:41.934] ([3]) PI Rcv Data error !!!
+[08/21 17:40:41.934] ([2]) COMM STOP !!!
+[08/21 17:40:41.934] ([3]) COMM STOP !!!
+[08/21 17:40:42.512] ([0]) [TESTUI] UI START !!!!!!!
+[08/21 17:40:42.512] ([0]) [CSHM::Open] GetSecurityDescriptor(,,) start
+[08/21 17:40:42.512] ([0]) [CSHM::Open] OpenFileMapping(,,) start
+[08/21 17:40:42.512] ([0]) [CSHM::Open] OpenFileMapping(,,) OK !
+[08/21 17:40:42.512] ([0]) [CSHM::Open] MapViewOfFile(,,) start
+[08/21 17:40:42.512] ([0]) [CSHM::Open] OK !
+[08/21 17:40:42.512] ([0]) [TESTUI] OK !!!!!!!
+[08/21 17:40:42.512] ([0]) [TESTUI] SetTimer !!!!!!!
+[08/21 17:40:42.886] ([0]) recvData() k = [0]
+[08/21 17:40:42.886] ([0]) CommFunc() <-- recvData() WSAEINTR
+[08/21 17:40:42.886] ([0]) recvData() timeout error [0]
+[08/21 17:40:42.886] ([0]) CommFunc() --> recvData() WSAEINTR
+[08/21 17:40:42.948] ([3]) PI Rcv Data error !!!
+[08/21 17:40:43.962] ([3]) PI Rcv Data error !!!
+[08/21 17:40:44.898] ([0]) recvData() k = [0]
+[08/21 17:40:44.898] ([0]) CommFunc() <-- recvData() WSAEINTR
+[08/21 17:40:44.898] ([0]) recvData() timeout error [0]
+[08/21 17:40:44.898] ([0]) CommFunc() --> recvData() WSAEINTR
+[08/21 17:40:44.976] ([3]) PI Rcv Data error !!!
+[08/21 17:40:45.990] ([3]) PI Rcv Data error !!!
+[08/21 17:40:46.911] ([0]) recvData() k = [0]
+[08/21 17:40:46.911] ([0]) CommFunc() <-- recvData() WSAEINTR
+[08/21 17:40:46.911] ([0]) recvData() timeout error [0]
+[08/21 17:40:46.911] ([0]) CommFunc() --> recvData() WSAEINTR
+[08/21 17:40:47.004] ([3]) PI Rcv Data error !!!
+[08/21 17:40:48.018] ([3]) PI Rcv Data error !!!
+[08/21 17:40:48.923] ([0]) recvData() k = [0]
+[08/21 17:40:48.923] ([0]) CommFunc() <-- recvData() WSAEINTR
+[08/21 17:40:48.923] ([0]) recvData() timeout error [0]
+[08/21 17:40:48.923] ([0]) CommFunc() --> recvData() WSAEINTR
+[08/21 17:40:49.032] ([3]) PI Rcv Data error !!!
+[08/21 17:40:49.563] ([0]) recvData() k = [1]
+[08/21 17:40:49.563] ([0]) recvData() --> recvSvcData()
+[08/21 17:40:49.563] ([0]) recvfrom() = [908] len=[4096]
+[08/21 17:40:49.563] ([0]) recvfrom() = [TT  CIJXDNBBACIJXKWPFACIJXPP  ACIYXASI ACXTR001XACXTR001YACXTR002XACXTR002YACXTR003XACXTR003YACXTR004XACXTR004YACXTR005XACXTR005YAIMJ1A   AIMJ1B   AIMJ2A   AIMJ2B   AIMR1S1  AIMR2S1  AIMR2S2  AIMR3S1  AIMR3S2  AAFFQSG1 AAFFQSG2 AAPJ109TAAAPJ110TAAAPJ111TAAAPJ112TAAAPJ113TAAAPJ114TAAAPJ115TAAAPJ116TAAAPJ122TAAAPJ123TAAAPJ124TAAAPJ125TAAAPJ126TAAAPJ127TAAAPJX110AAAPJX110SAAPJX210AAAPJX210SAAPJX310AAAPJX310SAAPJX410AAAPJX410SAAPJXA1HSAAPJXA2HSAAPJXA3HSAAPJXA4HSAAPJXP1DAAAPJXP1DSAAPJXP1HAAAPJXP2DAAAPJXP2DSAAPJXP2HAAAPJXP3DAAAPJXP3DSAAPJXP3HAAAPJXP4DAAAPJXP4DSAAPJXP4HAAAPYXA10AAAPYXAPDAAAPYXAPHAACDFXCDPAACDFXCDPBACDFXCDPCACDFXCDPDACDFXGPDAACDFXGPDBACDFXGPDCACDFXGPDDACDJXWCPAACDJXWCPBACDJXWCPCACDJXWCPDACDP073TAACDP074TAACDP075TAACDP076TAACDP085TAACDP086TAACDP087TAACDP088TAACDPXCDPAACDPXCDPBACDPXCDPCACDPXCDPDACDPXPETAACDPXPEX ACDT081TAACDT082TAACDT083TAACDT084TAACDT233TAACDT234TAACDT235TAACDT241TAAEE  `´.] 
+[08/21 17:40:49.563] ([0]) 16 recvfrom() = [12af840] 
+[08/21 17:40:49.563] ([0]) recvfrom() = [-1] len=[3188]
+[08/21 17:40:49.563] ([0]) recvfrom() = [`´.] 
+[08/21 17:40:49.563] ([0]) 16 recvfrom() = [12afbcc] 
+[08/21 17:40:49.563] ([0]) Receive()  len(4096)nleft(3188) error
+[08/21 17:40:49.563] ([0]) recvData() <-- recvSvcData()
+[08/21 17:40:49.563] ([0]) CommFunc() <-- recvData() WSAEINTR
+[08/21 17:40:49.563] ([0]) recvData() size error [4096][908]
+[08/21 17:40:50.046] ([3]) PI Rcv Data error !!!
+[08/21 17:40:50.046] ([2]) COMM STOP !!!
+[08/21 17:40:50.046] ([3]) COMM STOP !!!
+[08/21 17:40:51.060] ([3]) PI Rcv Data error !!!
+[08/21 17:40:52.088] ([3]) PI Rcv Data error !!!
